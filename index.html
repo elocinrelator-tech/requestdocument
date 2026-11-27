@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RSST Document Request</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Sora:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="landing">
+  <section>
+    <div class="brand"><img src="assets/logo.jpg" alt="RSST logo"><div><b>Renaissance School of Science and Technology</b><span>Morong, Rizal · For God and Country</span></div></div>
+    <h1>RSST Document Request</h1>
+    <p class="lead">Request your school documents online, pay at the cashier, and track every step until your document is ready for pick-up.</p>
+    <div class="fees" id="fees"></div>
+  </section>
+
+  <div class="ticket" id="authCard">
+    <div class="tabs"><button data-tab="login" class="on">Sign in</button><button data-tab="register">Register</button></div>
+
+    <form id="login">
+      <label>Email or Student ID No.</label><input name="id" required autocomplete="username">
+      <label>Password</label><input name="pw" type="password" required autocomplete="current-password">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:.7rem;gap:.5rem;flex-wrap:wrap">
+        <label class="chk" style="margin:0"><input type="checkbox" name="remember" id="remember"> Remember me</label>
+        <a href="#" id="toForgot">Forgot password?</a></div>
+      <p style="margin:.9rem 0 0"><button class="btn" style="width:100%">Sign in</button></p>
+      <p style="text-align:center;font-size:.8rem;margin:.8rem 0 0;color:var(--mut)">By signing in you agree to our <a href="#" class="ppLink">Privacy Policy</a>.</p>
+      <div class="hint">Demo staff accounts<br>admin@rsst.edu / admin123<br>registrar@rsst.edu / registrar123<br>cashier@rsst.edu / cashier123</div>
+    </form>
+
+    <form id="register" class="hide">
+      <label>Name</label>
+      <div class="row" style="grid-template-columns:2fr 2fr 1fr"><input name="last" placeholder="Last name" required><input name="first" placeholder="First name" required><input name="mi" placeholder="M.I." maxlength="2"></div>
+      <label>ID No.</label><input name="idNo" placeholder="e.g. BSCS-00438-23" required>
+      <label>Course</label><select name="course" id="regCourse" required></select>
+      <label>Email</label><input name="email" type="email" required>
+      <label>Password</label><input name="pw" type="password" minlength="6" required>
+      <label class="chk" style="margin-top:.9rem"><input type="checkbox" name="agree" required> <span>I have read and agree to the <a href="#" class="ppLink">Privacy Policy</a>.</span></label>
+      <p style="margin:.9rem 0 0"><button class="btn y" style="width:100%">Create student account</button></p>
+    </form>
+
+    <form id="forgot" class="hide">
+      <h3>Reset password</h3>
+      <div id="f1"><label>Your registered email</label><input name="email" type="email" required>
+        <p><button class="btn" style="width:100%">Send one-time PIN</button></p></div>
+      <div id="f2" class="hide"><div class="otpbox" id="otpDemo"></div>
+        <label>6-digit PIN</label><input name="otp" inputmode="numeric" maxlength="6">
+        <label>New password</label><input name="npw" type="password" minlength="6">
+        <p><button class="btn y" style="width:100%">Verify and reset</button></p></div>
+      <p style="text-align:center"><a href="#" id="toLogin">Back to sign in</a></p>
+    </form>
+  </div>
+</div>
+
+<div id="ppModal" class="modal hide"><div>
+  <button class="btn o sm x" id="ppClose">Close ✕</button>
+  <h2>Privacy Policy</h2>
+  <p><small>RSST Document Request · Renaissance School of Science and Technology, Inc., Morong, Rizal</small></p>
+  <p>We respect your privacy and handle your personal data in line with the Data Privacy Act of 2012 (Republic Act No. 10173).</p>
+  <h3>What we collect</h3>
+  <p>Your name, student ID number, course, email address, contact number, permanent address, and the details you enter in a document request, including photos of your payment receipt.</p>
+  <h3>Why we collect it</h3>
+  <p>Only to create your account, process and print the documents you request, verify your payment, notify you about your request, and keep records required by the school.</p>
+  <h3>Who can see it</h3>
+  <p>Only authorized RSST staff: the Cashier (payments), the Registrar (documents), and the system Administrator. We do not sell or share your data with outside parties, except when required by law.</p>
+  <h3>How we protect it</h3>
+  <p>Access is limited by role and protected by a password. Password resets use a one-time PIN sent to your registered email that expires in 10 minutes. Please keep your password private and log out on shared devices.</p>
+  <h3>Remember me</h3>
+  <p>If you tick "Remember me", this device keeps you signed in until you log out. Do not use it on a public or shared computer.</p>
+  <h3>How long we keep it</h3>
+  <p>Request records are kept only as long as needed for school record-keeping and are then deleted or archived according to school policy.</p>
+  <h3>Your rights</h3>
+  <p>You may ask to see, correct, or delete your personal data, or withdraw your consent, by contacting the Registrar at 0977-801-8915 / 2136261 or rsst.collegeregistrar2019@gmail.com.</p>
+</div></div>
+<script src="auth.js"></script>
+</body></html>
